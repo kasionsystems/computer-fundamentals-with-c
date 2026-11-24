@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Computer Fundamentals with C: a C course with drills · KasiOnSystems</title>
+<meta name="description" content="A 15-episode C programming course: videos, notes with practice problems, and drills checked with exact tests.">
+<link rel="canonical" href="https://kasionsystems.github.io/computer-fundamentals-with-c/">
+<meta property="og:type" content="website"><meta property="og:title" content="Computer Fundamentals with C: a C course with drills · KasiOnSystems"><meta property="og:description" content="A 15-episode C programming course: videos, notes with practice problems, and drills checked with exact tests."><meta property="og:url" content="https://kasionsystems.github.io/computer-fundamentals-with-c/">
+<link rel="icon" href="./assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="./assets/site.css"></head>
+<body>
+<header class="top"><div class="wrap"><a class="logo" href="./">Computer Fundamentals with C<span>by KasiOnSystems</span></a><nav><a href="./" aria-current="page">Course</a><a href="./videos/">Videos</a><a href="https://github.com/kasionsystems/computer-fundamentals-with-c-kit" rel="noopener">Drill kit</a></nav></div></header>
+
+<section class="hero"><div class="wrap">
+  <div class="kick">15 episodes · 3 modules</div>
+  <h1>Computer Fundamentals with C</h1>
+  <p>Learn C from the ground up: how a program runs, data types and input, loops and arrays, strings and functions. Every episode has a video, notes with practice problems, and drills you check with exact tests.</p>
+</div></section>
+<main class="wrap">
+  <h2>How every episode works</h2>
+  <div class="parts3">
+    <div class="q1"><b>1 · Learn</b>Watch the Concepts video, then read the notes.</div>
+    <div class="q2"><b>2 · Practise</b>Solve the two drills and check them with <span class="inl">check.sh</span>. Then do the homework.</div>
+    <div class="q3"><b>3 · Review</b>Only after your attempt: the Drills video solves both live, and the Traps video shows common mistakes.</div>
+  </div>
+
+  <h2>The episodes</h2>
+  <div class="mod"><h3>Module 1: Foundations</h3><ul class="eplist"><li><span class="n">1</span><span class="tt"><a href="episode-1/">Computing Basics, Structure of C &amp; Standard I/O</a></span><span class="st"></span></li><li><span class="n">2</span><span class="tt">Variables, Data Types &amp; Buffer Discipline</span><span class="st">coming soon</span></li><li><span class="n">3</span><span class="tt">Operators, Precedence &amp; Lvalue Rules</span><span class="st">coming soon</span></li><li><span class="n">4</span><span class="tt">Data Representation, Type Conversion &amp; Precision</span><span class="st">coming soon</span></li><li><span class="n">5</span><span class="tt">Conditional Statements &amp; Switch-Case</span><span class="st">coming soon</span></li></ul></div><div class="mod"><h3>Module 2: Loops and Arrays</h3><ul class="eplist"><li><span class="n">6</span><span class="tt">Loop Mechanics &amp; Accumulation</span><span class="st">coming soon</span></li><li><span class="n">7</span><span class="tt">Nested Loops &amp; Control Jumps</span><span class="st">coming soon</span></li><li><span class="n">8</span><span class="tt">Number-Based Algorithms</span><span class="st">coming soon</span></li><li><span class="n">9</span><span class="tt">1D Arrays &amp; Memory Indexing</span><span class="st">coming soon</span></li><li><span class="n">10</span><span class="tt">Searching, Sorting &amp; 2D Matrices</span><span class="st">coming soon</span></li></ul></div><div class="mod"><h3>Module 3: Strings and Functions</h3><ul class="eplist"><li><span class="n">11</span><span class="tt">Character Arrays &amp; Null Terminators</span><span class="st">coming soon</span></li><li><span class="n">12</span><span class="tt">String Manipulation &amp; <span class="inl">&lt;string.h&gt;</span></span><span class="st">coming soon</span></li><li><span class="n">13</span><span class="tt">Functions &amp; Pass-by-Value Discipline</span><span class="st">coming soon</span></li><li><span class="n">14</span><span class="tt">Arrays in Functions &amp; Modular Design</span><span class="st">coming soon</span></li><li><span class="n">15</span><span class="tt">Integrated Problem-Solving &amp; Debugging</span><span class="st">coming soon</span></li></ul></div>
+
+  <h2 id="setup">Before you start: Linux and gcc</h2>
+  <p>The course expects <b>Linux</b> with the <b>gcc</b> compiler. On <b>Windows</b>, install WSL: in PowerShell as administrator run <span class="inl">wsl --install</span>, restart, and work in the "Ubuntu" app. <b>macOS</b> also works: run <span class="inl">xcode-select --install</span>.</p>
+  <div class="sstep"><div class="sn">1</div><div class="sb"><b>Check that gcc is installed</b><pre class="code"><span class="l">gcc --version</span></pre><p>If it says <span class="inl">command not found</span> (Ubuntu / WSL):</p><pre class="code"><span class="l">sudo apt update</span><span class="l">sudo apt install build-essential</span></pre></div></div>
+  <div class="sstep"><div class="sn">2</div><div class="sb"><b>Get the drill kit</b><pre class="code"><span class="l">git clone https:<span class="tk-com">//github.com/kasionsystems/computer-fundamentals-with-c-kit</span></span><span class="l">cd computer-fundamentals-with-c-kit</span><span class="l">chmod +x check.sh</span></pre><p>Or open <a href="https://github.com/kasionsystems/computer-fundamentals-with-c-kit">the kit on GitHub</a> and use <b>Code → Download ZIP</b>.</p></div></div>
+  <div class="sstep"><div class="sn">3</div><div class="sb"><b>Check a drill</b><pre class="code"><span class="l">./check.sh my_drill1.c Module_1_Foundations/Episode_01_Basics_and_IO/ep01_drill1_tests.txt</span></pre><p>The checker compiles your code with strict flags, runs it on every test, and shows exactly where your output differs.</p></div></div>
+</main>
+<footer><div class="wrap">© 2026 KasiOnSystems. All rights reserved. You may download, print and use these materials for your own learning. Sharing, selling or publishing them, in whole or in part, needs written permission.<br>Independent course material. Not affiliated with or endorsed by any university or institution.</div></footer>
+</body></html>
