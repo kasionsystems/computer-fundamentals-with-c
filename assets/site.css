@@ -171,3 +171,6 @@ table.t td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-a
 }
 
 details.gate.sol { margin: 6px 0 10px; } details.gate.sol > summary { padding: 10px 0; }
+
+.band4 { background: #eaf7f1; border-color: #12805c; } .band4 .bk, .band4 b { color: #12805c; }
+.band5 { background: #f3eefc; border-color: #6340a6; } .band5 .bk, .band5 b { color: #6340a6; }
