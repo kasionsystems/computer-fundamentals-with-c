@@ -65,7 +65,7 @@ footer { border-top: 1px solid var(--line); margin-top: 56px; padding: 22px 0 40
 .vcard .meta { padding: 10px 12px 12px; }
 .vcard .meta b { display: block; font-size: 15px; }
 .vcard .meta span { font-size: 14px; color: var(--muted); }
-.vcard.off { opacity: .8; }
+.vcard.off { cursor: default; }
 a.vcard:hover { border-color: var(--ink); }
 .yt-note { font-size: 14px; color: var(--muted); }
 
