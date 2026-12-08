@@ -107,6 +107,9 @@ table.t td { padding: 8px 10px; border-bottom: 1px solid var(--line); vertical-a
 .callout.trap { background: #fff4f2; border-color: #f3c7c0; } .callout.trap .ct { color: var(--bad); }
 .callout.tip { background: #f0faf5; border-color: #bfe5d2; } .callout.tip .ct { color: var(--good); }
 .callout.key { background: var(--brand-soft); border-color: #f1d79a; } .callout.key .ct { color: var(--brand); }
+.callout.try ul { list-style: none; padding-left: 0; }
+.callout.try li { margin: 6px 0; }
+.callout.try .tryfoot { font-size: 0.9em; opacity: 0.8; margin-top: 6px; }
 .figure { margin: 8px 0 18px; text-align: center; overflow-x: auto; }
 .figure svg { max-width: 100%; height: auto; }
 .figure .cap { font-size: 14px; color: var(--muted); margin-top: 6px; text-align: left; }
