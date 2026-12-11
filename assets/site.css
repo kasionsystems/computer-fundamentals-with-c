@@ -177,3 +177,9 @@ details.gate.sol { margin: 6px 0 10px; } details.gate.sol > summary { padding: 1
 
 .band4 { background: #eaf7f1; border-color: #12805c; } .band4 .bk, .band4 b { color: #12805c; }
 .band5 { background: #f3eefc; border-color: #6340a6; } .band5 .bk, .band5 b { color: #6340a6; }
+
+/* Lesson banner: from Episode 3 on, the notes are grouped by lesson video */
+.lessonband { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin: 32px 0 -4px; padding: 10px 16px; border-radius: 12px; background: #0b1220; color: #fff; }
+.lessonband b { color: #f5b93b; }
+.lessonband span { font-weight: 600; }
+.lessonband em { font-style: normal; color: #b7c2d8; font-size: .9em; margin-left: auto; }
